@@ -103,7 +103,7 @@ dependencies {
     testImplementation("org.testcontainers:testcontainers-junit-jupiter:2.0.5")
     testImplementation("org.testcontainers:testcontainers:2.0.5")
 
-    testImplementation("org.awaitility:awaitility-kotlin:4.3.0")
+    testImplementation("org.awaitility:awaitility-kotlin:4.4.0")
     testImplementation("org.mockito.kotlin:mockito-kotlin:6.4.0")
 
     testImplementation("com.github.tomakehurst:wiremock-jre8-standalone:3.0.1")
