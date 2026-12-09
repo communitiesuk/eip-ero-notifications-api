@@ -36,7 +36,7 @@ fun gssCodesFilterExpression(gssCodes: List<String>): Expression =
         .expression("#gssCode IN (${List(gssCodes.size) { index -> ":gssCode_$index" }.joinToString(",")})")
         .putExpressionName("#gssCode", "gssCode")
         .also { filterExpression ->
-            gssCodes.onEachIndexed { index, gssCode ->
+            gssCodes.forEachIndexed { index, gssCode ->
                 filterExpression.putExpressionValue(":gssCode_$index", AttributeValue.fromS(gssCode))
             }
         }.build()
