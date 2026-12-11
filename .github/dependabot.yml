@@ -62,6 +62,9 @@ updates:
     ignore:
       # Node.js versions should always be manually updated
       - dependency-name: "@types/node"
+      # ts-jest (latest 29.x) requires typescript <7; remove once ts-jest supports TypeScript 7
+      - dependency-name: "typescript"
+        versions: [ ">=7" ]
     groups:
       # Group all lambda npm security updates
       templates-security-updates:
